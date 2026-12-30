@@ -1,0 +1,52 @@
+@font-face{font-family:'Space Grotesk';src:url(fonts/SpaceGrotesk.ttf) format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:'Inter';src:url(fonts/Inter.ttf) format('truetype');font-weight:100 900;font-display:swap}
+:root{--space:#080F1D;--blue:#37C9FF;--gold:#FFC857;--star:#F4F7FB;--panel:#101B30;--line:#24344F}
+*{box-sizing:border-box}
+html{background:var(--space);color-scheme:dark}
+body{margin:0;color:var(--star);font:400 1.0625rem/1.65 Inter,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,.brand,.button,.tag{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2rem,7vw,4rem);margin:.4em 0}
+h2{font-size:clamp(1.35rem,3.5vw,1.9rem);margin:2.2em 0 .6em}
+h3{margin:0 0 .4em;color:var(--blue);font-size:1.2rem}
+em{font-style:normal;color:var(--gold)}
+a{color:var(--blue);text-underline-offset:.18em}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+code{color:var(--gold);font-size:.92em}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--space);padding:.5rem 1rem;z-index:2}
+.top,main,footer{max-width:68rem;margin:0 auto;padding-inline:clamp(1rem,4vw,2rem)}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-block:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.3rem;color:var(--star);text-decoration:none;min-height:44px}
+.brand b{color:var(--blue)}.brand-mark{width:2.4rem}
+nav{display:flex;flex-wrap:wrap;gap:0 1.25rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--star)}
+nav a[aria-current]{color:var(--gold)}
+svg .line{fill:none;stroke:var(--blue);stroke-width:14;stroke-linejoin:round;stroke-linecap:round}
+svg .node{fill:var(--star)}svg .star{fill:var(--gold)}
+.hero{text-align:center;padding-block:clamp(1.5rem,7vw,4.5rem) 1rem}
+.hero-mark{width:min(15rem,55vw);overflow:visible}
+.hero-mark .line{stroke-dasharray:1;animation:draw 2.4s ease-out both}
+.hero-mark .star{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite}
+.lead{font-size:clamp(1.1rem,2.5vw,1.35rem);max-width:36rem;margin-inline:auto}
+.doc .lead{margin-inline:0}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.button{display:inline-flex;align-items:center;min-height:48px;padding:.5rem 1.3rem;border:2px solid var(--blue);border-radius:999px;color:var(--star);font-weight:700;text-decoration:none;text-align:center}
+.button.primary{background:var(--blue);color:var(--space)}
+.button:hover{border-color:var(--gold);color:var(--gold)}.button.primary:hover{background:var(--gold);color:var(--space)}
+.cards{list-style:none;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+.cards li{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.25rem;transition:border-color .3s}
+.cards li:hover{border-color:var(--blue)}.cards p{margin:0}
+.doc{max-width:44rem;padding-block:1rem}
+.doc li{margin-bottom:.4em}
+.date{color:#A9B8D0}
+footer{border-top:1px solid var(--line);margin-top:4rem;padding-block:2rem}
+.tag{color:var(--gold);font-weight:700;font-size:1.2rem}
+button{font:inherit;color:var(--star);background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 1rem;cursor:pointer}
+.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60rem 40rem at 50% -10%,#14325C,transparent 70%)}
+.sky::before,.sky::after{content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 22%,#F4F7FB,transparent),radial-gradient(1.5px 1.5px at 72% 14%,#F4F7FB,transparent),radial-gradient(1px 1px at 44% 66%,#37C9FF,transparent),radial-gradient(1.5px 1.5px at 88% 58%,#FFC857,transparent),radial-gradient(1px 1px at 27% 85%,#F4F7FB,transparent),radial-gradient(1px 1px at 61% 38%,#F4F7FB,transparent);background-size:23rem 19rem;animation:twinkle 5s ease-in-out infinite}
+.sky::after{background-size:17rem 29rem;animation-delay:-2.5s}
+/* Gentle and pausable by design, so it also runs when the system turns animations off. */
+.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pulse{50%{transform:scale(1.14);filter:drop-shadow(0 0 14px #FFC857)}}
+@keyframes twinkle{50%{opacity:.35}}

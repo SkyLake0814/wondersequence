@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="WonderSequence profile picture">
+<title>WonderSequence profile picture</title>
+
+<defs><radialGradient id="g"><stop stop-color="#14325C"/><stop offset="1" stop-color="#080F1D"/></radialGradient></defs>
+<rect width="800" height="800" fill="#080F1D"/><circle cx="400" cy="400" r="400" fill="url(#g)"/><g id="mark" data-safe="" transform="translate(96 171) scale(2.65)"><path d="M18 54L60 154L104 82L146 154L184 40" fill="none" stroke="#37C9FF" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#F4F7FB"><circle cx="18" cy="54" r="13"/><circle cx="60" cy="154" r="15"/><circle cx="104" cy="82" r="16"/><circle cx="146" cy="154" r="17"/></g>
+<path d="M184 0Q191 33 224 40Q191 47 184 80Q177 47 144 40Q177 33 184 0Z" fill="#FFC857"/></g>
+</svg>
